@@ -1,0 +1,25 @@
+# Roblox Studio backups
+*.rbxlx
+*.rbxmx
+*.bak
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Node modules (if used for build tools)
+node_modules/
+
+# Local environment files
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS temp files
+*~
+*.tmp
